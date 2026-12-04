@@ -6,6 +6,12 @@ Este projeto representa um exercício de aprendizado, **não um trabalho comerci
 
 **[Abrir a demonstração no GitHub Pages](https://jkdev31.github.io/calculadora/)**
 
+## Prévia visual
+
+![Prévia da Calculadora JavaScript educacional, com título do projeto, tecnologias HTML, CSS e JavaScript e a interface da calculadora com visor e botões](img/preview-social.png)
+
+*Imagem de apresentação baseada em uma captura real da interface, preparada para compartilhamento. Projeto educacional, não comercial.*
+
 ## Funcionalidades
 
 - Operações básicas: adição (`+`), subtração (`-`), multiplicação (`*`) e divisão (`/`).
